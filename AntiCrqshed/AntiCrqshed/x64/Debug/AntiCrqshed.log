@@ -1,0 +1,19 @@
+﻿  AntiCrqshed.cpp
+C:\Users\hp\Desktop\aooIot\AntiCrqshed\AntiCrqshed\CoreDump.h(15,23): warning C4244: '=' : conversion de 'SOCKET' en 'int', perte possible de données
+  (compiler le fichier source 'AntiCrqshed.cpp')
+  
+C:\Users\hp\Desktop\aooIot\AntiCrqshed\AntiCrqshed\CoreDump.h(27,44): warning C4267: 'argument' : conversion de 'size_t' en 'int', perte possible de données
+  (compiler le fichier source 'AntiCrqshed.cpp')
+  
+C:\Users\hp\Desktop\aooIot\AntiCrqshed\AntiCrqshed\Server.h(16,23): warning C4244: '=' : conversion de 'SOCKET' en 'int', perte possible de données
+  (compiler le fichier source 'AntiCrqshed.cpp')
+  
+C:\Users\hp\Desktop\aooIot\AntiCrqshed\AntiCrqshed\Server.h(27,33): warning C4244: 'initialisation' : conversion de 'SOCKET' en 'int', perte possible de données
+  (compiler le fichier source 'AntiCrqshed.cpp')
+  
+C:\Users\hp\Desktop\aooIot\AntiCrqshed\AntiCrqshed\CommandRunner.h(17,48): warning C4267: 'argument' : conversion de 'size_t' en 'int', perte possible de données
+  (compiler le fichier source 'AntiCrqshed.cpp')
+  
+  AntiCrqshed.vcxproj -> C:\Users\hp\Desktop\aooIot\AntiCrqshed\x64\Debug\AntiCrqshed.exe
+  'pwsh.exe' n'est pas reconnu en tant que commande interne
+  ou externe, un programme exécutable ou un fichier de commandes.
